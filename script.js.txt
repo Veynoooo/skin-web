@@ -1,0 +1,30 @@
+// Login-Formular
+document.getElementById("loginForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    const email = document.getElementById("email").value;
+    const password = document.getElementById("password").value;
+
+    console.log("Login-Daten (temporär):", email, password);
+
+    // Skins anzeigen
+    loadSkins();
+
+    document.getElementById("loginSection").style.display = "none";
+    document.getElementById("skinsSection").style.display = "block";
+});
+
+// Skins aus skins.json laden
+function loadSkins() {
+    fetch('skins.json')
+        .then(response => response.json())
+        .then(data => {
+            const list = document.getElementById("skinList");
+            list.innerHTML = ""; // Liste leeren
+            data.forEach(name => {
+                const li = document.createElement("li");
+                li.textContent = name;
+                list.appendChild(li);
+            });
+        })
+        .catch(err => console.error("Fehler beim Laden der Skins:", err));
+}

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>R6 Skin Vault</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>R6 Skin Vault</h1>
+    </header>
+
+    <main>
+        <section id="loginSection">
+            <h2>Login</h2>
+            <form id="loginForm">
+                <input type="text" id="email" placeholder="Email"><br>
+                <input type="password" id="password" placeholder="Passwort"><br>
+                <button type="submit">Login</button>
+            </form>
+        </section>
+
+        <section id="skinsSection" style="display:none;">
+            <h2>Deine Skins</h2>
+            <ul id="skinList"></ul>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+[
+    "Skin Alpha",
+    "Skin Bravo",
+    "Skin Charlie",
+    "Skin Delta",
+    "Skin Echo",
+    "Skin Foxtrot",
+    "Skin Golf",
+    "Skin Hotel"
+]
